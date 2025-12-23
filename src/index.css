@@ -1,0 +1,142 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Definition of the design system. All colors, gradients, fonts, etc should be defined here. 
+All colors MUST be HSL.
+*/
+
+@layer base {
+  :root {
+    --background: 210 25% 98%;
+    --foreground: 215 25% 15%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 215 25% 15%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 215 25% 15%;
+
+    /* Professional blue/teal for trust and intelligence */
+    --primary: 200 85% 42%;
+    --primary-foreground: 0 0% 100%;
+    --primary-light: 200 85% 92%;
+    
+    /* Warm amber for AI suggestions and highlights */
+    --secondary: 35 100% 50%;
+    --secondary-foreground: 215 25% 15%;
+    --secondary-light: 35 100% 95%;
+
+    --muted: 210 25% 95%;
+    --muted-foreground: 215 15% 45%;
+
+    --accent: 200 85% 92%;
+    --accent-foreground: 200 85% 42%;
+
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 215 20% 88%;
+    --input: 215 20% 88%;
+    --ring: 200 85% 42%;
+
+    --radius: 0.75rem;
+
+    /* Status colors */
+    --success: 145 65% 45%;
+    --success-light: 145 65% 95%;
+    --warning: 35 100% 50%;
+    --warning-light: 35 100% 95%;
+    --info: 200 85% 42%;
+    --info-light: 200 85% 92%;
+
+    /* Sidebar */
+    --sidebar-background: 0 0% 100%;
+    --sidebar-foreground: 215 25% 15%;
+    --sidebar-primary: 200 85% 42%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 210 25% 95%;
+    --sidebar-accent-foreground: 215 25% 15%;
+    --sidebar-border: 215 20% 88%;
+    --sidebar-ring: 200 85% 42%;
+
+    /* Gradients */
+    --gradient-primary: linear-gradient(135deg, hsl(200, 85%, 42%), hsl(200, 85%, 52%));
+    --gradient-secondary: linear-gradient(135deg, hsl(35, 100%, 50%), hsl(35, 100%, 60%));
+    --gradient-subtle: linear-gradient(180deg, hsl(210, 25%, 98%), hsl(0, 0%, 100%));
+    
+    /* Shadows */
+    --shadow-sm: 0 1px 2px 0 hsl(215 25% 15% / 0.05);
+    --shadow-md: 0 4px 6px -1px hsl(215 25% 15% / 0.1), 0 2px 4px -1px hsl(215 25% 15% / 0.06);
+    --shadow-lg: 0 10px 15px -3px hsl(215 25% 15% / 0.1), 0 4px 6px -2px hsl(215 25% 15% / 0.05);
+    
+    /* Animations */
+    --transition-smooth: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  }
+
+  .dark {
+    --background: 215 28% 12%;
+    --foreground: 210 25% 95%;
+
+    --card: 215 25% 15%;
+    --card-foreground: 210 25% 95%;
+
+    --popover: 215 25% 15%;
+    --popover-foreground: 210 25% 95%;
+
+    --primary: 200 85% 52%;
+    --primary-foreground: 215 28% 12%;
+    --primary-light: 200 85% 20%;
+
+    --secondary: 35 100% 55%;
+    --secondary-foreground: 215 28% 12%;
+    --secondary-light: 35 100% 20%;
+
+    --muted: 215 25% 18%;
+    --muted-foreground: 215 15% 60%;
+
+    --accent: 200 85% 20%;
+    --accent-foreground: 200 85% 52%;
+
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 215 25% 22%;
+    --input: 215 25% 22%;
+    --ring: 200 85% 52%;
+
+    --success: 145 65% 50%;
+    --success-light: 145 65% 20%;
+    --warning: 35 100% 55%;
+    --warning-light: 35 100% 20%;
+    --info: 200 85% 52%;
+    --info-light: 200 85% 20%;
+
+    --sidebar-background: 215 25% 15%;
+    --sidebar-foreground: 210 25% 95%;
+    --sidebar-primary: 200 85% 52%;
+    --sidebar-primary-foreground: 215 28% 12%;
+    --sidebar-accent: 215 25% 18%;
+    --sidebar-accent-foreground: 210 25% 95%;
+    --sidebar-border: 215 25% 22%;
+    --sidebar-ring: 200 85% 52%;
+
+    --gradient-primary: linear-gradient(135deg, hsl(200, 85%, 52%), hsl(200, 85%, 62%));
+    --gradient-secondary: linear-gradient(135deg, hsl(35, 100%, 55%), hsl(35, 100%, 65%));
+    --gradient-subtle: linear-gradient(180deg, hsl(215, 28%, 12%), hsl(215, 25%, 15%));
+    
+    --shadow-sm: 0 1px 2px 0 hsl(0 0% 0% / 0.2);
+    --shadow-md: 0 4px 6px -1px hsl(0 0% 0% / 0.3), 0 2px 4px -1px hsl(0 0% 0% / 0.2);
+    --shadow-lg: 0 10px 15px -3px hsl(0 0% 0% / 0.3), 0 4px 6px -2px hsl(0 0% 0% / 0.2);
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+}
